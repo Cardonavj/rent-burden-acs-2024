@@ -1,0 +1,21 @@
+"comparison","metric","difference","se","lower","upper","crosses_zero"
+"nnet_income - pom_income","accuracy",0.00606,0.00134,0.00339,0.00873,FALSE
+"nnet_income - pom_income","off_by_two",-0.01707,0.00059,-0.01824,-0.0159,FALSE
+"nnet_income - pom_income","kappa_linear",0.02156,0.00173,0.01813,0.025,FALSE
+"nnet_income - pom_income","kappa_quadratic",0.02678,0.00162,0.02355,0.03001,FALSE
+"nnet_income - tree_income","accuracy",0.00624,0.00119,0.00386,0.00862,FALSE
+"nnet_income - tree_income","off_by_two",-0.00713,0.00045,-0.00803,-0.00623,FALSE
+"nnet_income - tree_income","kappa_linear",0.01154,0.0014,0.00875,0.01434,FALSE
+"nnet_income - tree_income","kappa_quadratic",0.01559,0.00123,0.01315,0.01804,FALSE
+"tree_income - pom_income","accuracy",-0.00018,0.00153,-0.00322,0.00286,TRUE
+"tree_income - pom_income","off_by_two",-0.00994,0.00054,-0.01101,-0.00887,FALSE
+"tree_income - pom_income","kappa_linear",0.01002,0.00187,0.00629,0.01375,FALSE
+"tree_income - pom_income","kappa_quadratic",0.01119,0.00163,0.00794,0.01444,FALSE
+"nnet_no_income - pom_no_income","accuracy",-0.048,0.002,-0.05198,-0.04402,FALSE
+"nnet_no_income - pom_no_income","off_by_two",-0.12758,0.00148,-0.13052,-0.12463,FALSE
+"nnet_no_income - pom_no_income","kappa_linear",0.02025,0.0027,0.01488,0.02561,FALSE
+"nnet_no_income - pom_no_income","kappa_quadratic",0.0548,0.00332,0.04819,0.06141,FALSE
+"tree_no_income - pom_no_income","accuracy",-0.01478,0.00163,-0.01803,-0.01153,FALSE
+"tree_no_income - pom_no_income","off_by_two",-0.0612,0.00126,-0.06372,-0.05869,FALSE
+"tree_no_income - pom_no_income","kappa_linear",0.02234,0.0025,0.01737,0.02731,FALSE
+"tree_no_income - pom_no_income","kappa_quadratic",0.03469,0.00292,0.02888,0.0405,FALSE

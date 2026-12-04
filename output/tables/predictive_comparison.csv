@@ -1,0 +1,8 @@
+"model","accuracy","kappa_linear","kappa_quadratic","off_by_two"
+"BASELINE - predict the largest category for every household",0.4803,0,0,0.2629
+"POM with household income",0.6908,0.6033,0.6928,0.0408
+"ORDINAL TREE with household income",0.6906,0.6133,0.704,0.0309
+"ORDINAL NEURAL NETWORK with household income",0.6969,0.6248,0.7196,0.0237
+"POM without household income",0.5358,0.2484,0.29,0.2074
+"ORDINAL TREE without household income",0.521,0.2707,0.3247,0.1462
+"ORDINAL NEURAL NETWORK without household income",0.4878,0.2686,0.3448,0.0799

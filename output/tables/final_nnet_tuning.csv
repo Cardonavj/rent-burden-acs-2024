@@ -1,0 +1,9 @@
+"size","decay","kappa","predictors","chosen","nonmonotone_pct"
+4,0.001,0.458991752947679,"with_income",FALSE,0.891
+8,0.001,0.548988895142645,"with_income",FALSE,0.891
+16,0.001,0.388958644167178,"with_income",FALSE,0.891
+8,0.1,0.625646866358342,"with_income",TRUE,0.891
+4,0.001,0.233487771784791,"no_income",FALSE,0
+8,0.001,0.262526507682977,"no_income",FALSE,0
+16,0.001,0.215137940984393,"no_income",FALSE,0
+8,0.1,0.269537901411341,"no_income",TRUE,0

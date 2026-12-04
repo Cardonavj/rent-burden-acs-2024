@@ -1,0 +1,22 @@
+"key","model","category","precision","recall","f1"
+"baseline","BASELINE - predict the largest category for every household","Not burdened (<30%)",0.480311121715526,1,0.64893266647743
+"baseline","BASELINE - predict the largest category for every household","Burdened (30-49%)",NA,0,NA
+"baseline","BASELINE - predict the largest category for every household","Severely burdened (>=50%)",NA,0,NA
+"pom_income","POM with household income","Not burdened (<30%)",0.7521814288465,0.846980821454659,0.796771239900604
+"pom_income","POM with household income","Burdened (30-49%)",0.472441838652959,0.388368668246263,0.426299647206668
+"pom_income","POM with household income","Severely burdened (>=50%)",0.742812366960996,0.70085991633918,0.721226582218375
+"tree_income","ORDINAL TREE with household income","Not burdened (<30%)",0.812781775959549,0.764304565812184,0.787798113420899
+"tree_income","ORDINAL TREE with household income","Burdened (30-49%)",0.463487746388255,0.53775111388212,0.497865318219256
+"tree_income","ORDINAL TREE with household income","Severely burdened (>=50%)",0.740520456486298,0.705355310024805,0.722510257468364
+"nnet_income","ORDINAL NEURAL NETWORK with household income","Not burdened (<30%)",0.813660431184214,0.776075047650446,0.794423432463693
+"nnet_income","ORDINAL NEURAL NETWORK with household income","Burdened (30-49%)",0.463477571460471,0.559649459244199,0.507043533120258
+"nnet_income","ORDINAL NEURAL NETWORK with household income","Severely burdened (>=50%)",0.778191303262744,0.686199159132441,0.729305785110976
+"pom_no_income","POM without household income","Not burdened (<30%)",0.555533591080014,0.861412538783034,0.675457719931447
+"pom_no_income","POM without household income","Burdened (30-49%)",NA,0,NA
+"pom_no_income","POM without household income","Severely burdened (>=50%)",0.478295757954768,0.46421580255999,0.471150611709733
+"tree_no_income","ORDINAL TREE without household income","Not burdened (<30%)",0.593534199866687,0.74975739604058,0.662561513090561
+"tree_no_income","ORDINAL TREE without household income","Burdened (30-49%)",0.312969178075635,0.24762007765895,0.276485684972308
+"tree_no_income","ORDINAL TREE without household income","Severely burdened (>=50%)",0.512008263364048,0.37021392016195,0.429716209532903
+"nnet_no_income","ORDINAL NEURAL NETWORK without household income","Not burdened (<30%)",0.647158051098823,0.615438760575112,0.630899975640556
+"nnet_no_income","ORDINAL NEURAL NETWORK without household income","Burdened (30-49%)",0.301120357121651,0.517758342338609,0.380783080694315
+"nnet_no_income","ORDINAL NEURAL NETWORK without household income","Severely burdened (>=50%)",0.582438507037755,0.225465674631462,0.325087786151293

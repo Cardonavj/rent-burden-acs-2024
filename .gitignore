@@ -1,0 +1,24 @@
+# Raw and intermediate data are large and freely available from the
+# Census Bureau; see README for the download step.
+data/
+*.csv.gz
+*.zip
+
+# Fitted model objects run to hundreds of megabytes each.
+*.rds
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+desktop.ini
+Thumbs.db

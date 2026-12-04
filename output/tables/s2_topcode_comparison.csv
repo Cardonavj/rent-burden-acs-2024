@@ -1,0 +1,33 @@
+"","primary","s2_no_topcode","pct_change"
+"LOG_HINCP",0.0646,0.0784,21.4
+"STRUCTUREMobile home / other",0.344,0.3694,7.4
+"EDUCGraduate / professional",2.1564,2.0194,-6.4
+"EDUCBachelor's degree",1.7698,1.7,-3.9
+"RACE_ETHAIAN, non-Hispanic",0.384,0.3985,3.8
+"REGION_NAMEWest",1.8964,1.8302,-3.5
+"STRUCTURE2-4 units",0.6452,0.6667,3.3
+"STRUCTURE5-19 units",0.7356,0.7571,2.9
+"REGION_NAMENortheast",1.211,1.1758,-2.9
+"EMPLOYNot in labor force",0.7932,0.7707,-2.8
+"EMPLOYUnemployed",1.1332,1.1014,-2.8
+"REGION_NAMEMidwest",0.5699,0.5817,2.1
+"HHTYPENonfamily, living alone",0.8413,0.8568,1.8
+"HHTYPENonfamily, not alone",0.9177,0.9047,-1.4
+"HHTYPEOther family",1.0143,1.0288,1.4
+"EDUCSome college / associate",1.2544,1.2381,-1.3
+"RACE_ETHAsian, non-Hispanic",1.1728,1.1581,-1.3
+"RACE_ETHOther, non-Hispanic",1.5711,1.5536,-1.1
+"HH_SIZE",1.1525,1.1412,-1
+"AGE_GRP45-54",1.0047,0.9969,-0.8
+"RACE_ETHNHPI, non-Hispanic",1.3892,1.3789,-0.7
+"EDUCLess than high school",0.7557,0.7598,0.5
+"RACE_ETHHispanic or Latino",1.2349,1.2395,0.4
+"AGE_GRP35-44",1.0294,1.0261,-0.3
+"STRUCTURE20+ units",0.8864,0.8895,0.3
+"AGE_GRP55-64",0.856,0.8578,0.2
+"RACE_ETHBlack, non-Hispanic",1.0274,1.0295,0.2
+"RACE_ETHTwo or more races, non-Hispanic",1.0412,1.0432,0.2
+"AGE_GRP65+",0.8496,0.8501,0.1
+"AGE_GRP15-24",1.1574,1.1576,0
+"Not burdened (<30%)|Burdened (30-49%)",0,0,NA
+"Burdened (30-49%)|Severely burdened (>=50%)",0,0,NA
