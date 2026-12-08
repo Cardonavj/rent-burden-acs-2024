@@ -169,6 +169,7 @@ already finished.
 python3 scripts/12_forest_plot.py
 python3 scripts/19_predictive_figures.py
 python3 scripts/21_build_dashboard.py
+python3 scripts/23_state_map.py
 ```
 
 ## Script index
@@ -192,6 +193,7 @@ python3 scripts/21_build_dashboard.py
 | `18` | 6 | Export result tables |
 | `19` | 6 | Predictive comparison figures |
 | `22` | 6 | Replicate-weight intervals for the predictive metrics |
+| `23` | 3 | State tile map (Figure 5.9) |
 | `20` | 7 | Dashboard estimates with design-based standard errors |
 | `21` | 7 | Build the dashboard |
 | `_predictive_metrics.R` | — | Shared weighted scoring functions |
